@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/23492c064bad4098a1122bc3f4bd0651/artifacts
+deleted_time: 1755345409854
+end_time: 1755345191574
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 23492c064bad4098a1122bc3f4bd0651
+run_name: judicious-sheep-395
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755345185539
+status: 4
+tags: []
+user_id: HP

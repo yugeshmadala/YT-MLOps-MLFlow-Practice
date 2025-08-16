@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/15a75b01658644d6adc104868074ed8b/artifacts
+end_time: 1755345578129
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 15a75b01658644d6adc104868074ed8b
+run_name: grandiose-pug-556
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755345572613
+status: 3
+tags: []
+user_id: HP

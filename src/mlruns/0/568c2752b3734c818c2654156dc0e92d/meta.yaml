@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/568c2752b3734c818c2654156dc0e92d/artifacts
+deleted_time: 1755345409854
+end_time: 1755344995843
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 568c2752b3734c818c2654156dc0e92d
+run_name: unique-croc-510
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755344995589
+status: 4
+tags: []
+user_id: HP

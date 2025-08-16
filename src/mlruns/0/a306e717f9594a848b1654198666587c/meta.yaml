@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/a306e717f9594a848b1654198666587c/artifacts
+end_time: 1755345312947
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a306e717f9594a848b1654198666587c
+run_name: shivering-conch-961
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755345303270
+status: 3
+tags: []
+user_id: HP

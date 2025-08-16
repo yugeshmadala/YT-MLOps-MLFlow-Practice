@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/42f20aafb4b6401d82b6518ab030f6b2/artifacts
+end_time: 1755345546436
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 42f20aafb4b6401d82b6518ab030f6b2
+run_name: capricious-goat-39
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755345541228
+status: 3
+tags: []
+user_id: HP
