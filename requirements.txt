@@ -4,4 +4,4 @@ scikit-learn
 matplotlib 
 seaborn 
 dagshub
-mlflow==2.9.2
+mlflow

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/672715790911322971/01eaa569a9da40208535673517d271f2/artifacts
+deleted_time: 1755523135956
+end_time: 1755522982248
+entry_point_name: ''
+experiment_id: '672715790911322971'
+lifecycle_stage: deleted
+run_id: 01eaa569a9da40208535673517d271f2
+run_name: peaceful-zebra-419
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755522952987
+status: 4
+tags: []
+user_id: HP

@@ -53,7 +53,7 @@ with mlflow.start_run():
     mlflow.log_artifact(__file__)
 
     # tags
-    mlflow.set_tags({"Author": 'Vikash', "Project": "Wine Classification"})
+    mlflow.set_tags({"Author": 'Yugesh', "Project": "Wine Classification"})
 
     # Log the model
     mlflow.sklearn.log_model(sk_model=rf, artifact_path="Random-Forest-Model")
