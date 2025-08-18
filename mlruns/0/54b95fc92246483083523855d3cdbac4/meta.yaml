@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/54b95fc92246483083523855d3cdbac4/artifacts
+end_time: 1755355378767
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 54b95fc92246483083523855d3cdbac4
+run_name: respected-wasp-185
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755355356038
+status: 3
+tags: []
+user_id: HP
