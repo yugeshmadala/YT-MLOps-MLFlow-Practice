@@ -20,8 +20,8 @@ y = wine.target
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.10, random_state=42)
 
 # Define the params for RF model
-max_depth = 8
-n_estimators = 5
+max_depth = 10
+n_estimators = 10
 
 # Mention your experiment below
 mlflow.set_experiment('YT-MLOPS-Exp2')
@@ -56,6 +56,7 @@ with mlflow.start_run():
     mlflow.set_tags({"Author": 'Vikash', "Project": "Wine Classification"})
 
     # Log the model
-    mlflow.sklearn.log_model(rf, "Random-Forest-Model")
+    mlflow.sklearn.log_model(sk_model=rf, artifact_path="Random-Forest-Model")
+
 
     print(accuracy)
