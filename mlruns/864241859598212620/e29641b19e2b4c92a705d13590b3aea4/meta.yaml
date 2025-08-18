@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/e29641b19e2b4c92a705d13590b3aea4/artifacts
+end_time: 1755524675303
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: e29641b19e2b4c92a705d13590b3aea4
+run_name: flawless-kite-676
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524675232
+status: 3
+tags: []
+user_id: HP

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/27eee4ed4c1d497286ce418b43aff4cb/artifacts
+end_time: 1755524674739
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: 27eee4ed4c1d497286ce418b43aff4cb
+run_name: rare-fawn-269
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524674658
+status: 3
+tags: []
+user_id: HP

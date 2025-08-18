@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/models/m-16bffc76a212441294f91d18e39b8b26/artifacts
+creation_timestamp: 1755524675663
+experiment_id: '864241859598212620'
+last_updated_timestamp: 1755524689726
+model_id: m-16bffc76a212441294f91d18e39b8b26
+model_type: null
+name: random_forest
+source_run_id: 3424962b5bbb4c50b70aec65d805e494
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/23706c53b8ec4d48b0d7dee5f1c9430c/artifacts
+end_time: 1755524674879
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: 23706c53b8ec4d48b0d7dee5f1c9430c
+run_name: orderly-asp-111
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524674755
+status: 3
+tags: []
+user_id: HP

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/0c0c46b18b71417f85844910fa911bc4/artifacts
+end_time: 1755524675068
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: 0c0c46b18b71417f85844910fa911bc4
+run_name: thundering-ox-921
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524675014
+status: 3
+tags: []
+user_id: HP

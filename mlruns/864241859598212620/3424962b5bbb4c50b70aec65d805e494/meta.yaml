@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/3424962b5bbb4c50b70aec65d805e494/artifacts
+end_time: 1755524689995
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: 3424962b5bbb4c50b70aec65d805e494
+run_name: brawny-fox-198
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524668602
+status: 3
+tags: []
+user_id: HP

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/193eb0dcdaa44801a8d0cf3d2d185248/artifacts
+end_time: 1755524675228
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: 193eb0dcdaa44801a8d0cf3d2d185248
+run_name: spiffy-quail-237
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524675156
+status: 3
+tags: []
+user_id: HP

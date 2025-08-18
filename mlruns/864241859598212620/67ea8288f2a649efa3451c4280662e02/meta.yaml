@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/67ea8288f2a649efa3451c4280662e02/artifacts
+end_time: 1755524675471
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: 67ea8288f2a649efa3451c4280662e02
+run_name: selective-mole-775
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524675393
+status: 3
+tags: []
+user_id: HP

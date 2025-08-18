@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/82d7c0e4740b49a6ba7de17c9dbf0ebb/artifacts
+end_time: 1755524674468
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: 82d7c0e4740b49a6ba7de17c9dbf0ebb
+run_name: flawless-foal-977
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524674282
+status: 3
+tags: []
+user_id: HP

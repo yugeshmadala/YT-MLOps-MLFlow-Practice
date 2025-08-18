@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620
+creation_time: 1755524666842
+experiment_id: '864241859598212620'
+last_update_time: 1755524666842
+lifecycle_stage: active
+name: breast-cancer-rf-classification-tuning

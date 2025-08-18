@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/MLFlow/YT-MLOps-MLFlow-Practice/mlruns/864241859598212620/483c54dc55a741d1b145822d871176d6/artifacts
+end_time: 1755524675008
+entry_point_name: ''
+experiment_id: '864241859598212620'
+lifecycle_stage: active
+run_id: 483c54dc55a741d1b145822d871176d6
+run_name: suave-vole-394
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755524674887
+status: 3
+tags: []
+user_id: HP
